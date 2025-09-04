@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<!DOCTYPE suppressions PUBLIC
+        "-//Checkstyle//DTD SuppressionFilter Configuration 1.2//EN"
+        "https://checkstyle.org/dtds/suppressions_1_2.dtd">
+
+<suppressions>
+    <!-- Ignora fontes geradas -->
+    <suppress files="[/\\]target[/\\]generated-sources[/\\].*" checks=".*"/>
+    <!-- Exemplo: ignorar Javadoc em testes -->
+    <suppress files="[/\\]src[/\\]test[/\\]java[/\\].*" checks="JavadocMethod"/>
+</suppressions>
